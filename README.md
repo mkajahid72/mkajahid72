@@ -1,6 +1,8 @@
 # MKA Shahinoor Rahman Jahid
 
-Real estate and economic zone development executive. I work on data-driven planning, economic analysis and risk-evaluation frameworks for large-scale real estate, industrial parks and economic zones, with the aim of reducing delays, cost overruns and underused assets in major development projects.
+Chief Executive Officer of Akij Property Development Limited (Akij Resource). I work on data-driven planning, economic analysis and risk-evaluation frameworks for large-scale real estate, industrial parks and economic zones, with the aim of reducing delays, cost overruns and underused assets in major development projects.
+
+Portfolio: https://mkajahid72.github.io
 
 ## Open-source tools
 
