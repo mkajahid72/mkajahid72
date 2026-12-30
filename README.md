@@ -2,7 +2,7 @@
 
 Chief Executive Officer of Akij Property Development Limited (Akij Resource). I work on data-driven planning, economic analysis and risk-evaluation frameworks for large-scale real estate, industrial parks and economic zones, with the aim of reducing delays, cost overruns and underused assets in major development projects.
 
-Portfolio: https://mkajahid72.github.io
+Portfolio: https://mkajahid72.github.io · LinkedIn: https://www.linkedin.com/in/mka-shahinoor-rahman-jahid-8414122a/
 
 ## Open-source tools
 
